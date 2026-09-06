@@ -87,4 +87,3 @@ Install and run `intel_gpu_top` or `radeontop`:
 sudo intel_gpu_top
 # Check the "Video" engine utilization.
 ```
-

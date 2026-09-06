@@ -75,4 +75,3 @@ To prevent unauthorized devices on your network from viewing your screen:
 1. **Dynamic Session Tokens**: Orbiscreen generates an ephemeral cryptographic token for each active session.
 2. **Access Control**: Requests to `/stream.ts` or `/api/input` must provide the valid session token via the `Authorization: Bearer <token>` header or `?token=<token>` query parameter.
 3. Over direct USB (AOA), the token is exchanged privately across the USB bulk pipe before streaming begins.
-

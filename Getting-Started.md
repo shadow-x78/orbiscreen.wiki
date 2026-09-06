@@ -130,4 +130,3 @@ You can also check the live session stats at any time:
 ```bash
 orbiscreen status
 ```
-

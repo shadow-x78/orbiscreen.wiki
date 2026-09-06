@@ -98,4 +98,3 @@ Currently, Orbiscreen focuses on ultra-low latency video and reverse input injec
 
 ### Why does Orbiscreen not require ADB?
 Orbiscreen uses the native **Android Open Accessory (AOA)** protocol. AOA turns your Linux PC into a USB host accessory, allowing direct bi-directional USB communication without Developer Options, USB Debugging, or ADB tools.
-

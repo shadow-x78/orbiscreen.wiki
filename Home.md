@@ -1,6 +1,6 @@
-# Welcome to the Orbiscreen Wiki
-
 <div align="center">
+
+# Orbiscreen Documentation
 
 [![Version](https://img.shields.io/badge/version-0.23.2-2563eb?style=flat-square&logo=semver)](https://github.com/shadow-x78/orbiscreen/releases)
 [![License](https://img.shields.io/badge/license-GPL--3.0-dc2626?style=flat-square)](https://github.com/shadow-x78/orbiscreen/blob/main/LICENSE)
@@ -9,7 +9,7 @@
 
 **Turn any Android tablet or phone into a high-performance second monitor for Linux (Wayland & X11) with ultra-low latency, hardware encoding, and reverse touch & mouse control.**
 
-[🌍 اقرأ باللغة العربية (Read in Arabic)](Home-Arabic)
+[🌍 اقرأ باللغة العربية (Read in Arabic)](Home-Arabic) · [🚀 Getting Started](Getting-Started) · [🔧 Troubleshooting & FAQ](Troubleshooting-&-FAQ)
 
 </div>
 
@@ -78,4 +78,3 @@ graph TD
 - **Bug Reports & Feature Requests**: [GitHub Issues](https://github.com/shadow-x78/orbiscreen/issues)
 - **Community Discussions**: [GitHub Discussions](https://github.com/shadow-x78/orbiscreen/discussions)
 - **Code of Conduct**: [Contributor Covenant](https://github.com/shadow-x78/orbiscreen?tab=coc-ov-file#readme)
-

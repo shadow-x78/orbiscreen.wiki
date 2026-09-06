@@ -1,6 +1,6 @@
-# مرحباً بكم في ويكي Orbiscreen 🌟
-
 <div align="center">
+
+# موسوعة توثيق Orbiscreen
 
 [![الإصدار](https://img.shields.io/badge/version-0.23.2-2563eb?style=flat-square&logo=semver)](https://github.com/shadow-x78/orbiscreen/releases)
 [![الرخصة](https://img.shields.io/badge/license-GPL--3.0-dc2626?style=flat-square)](https://github.com/shadow-x78/orbiscreen/blob/main/LICENSE)
@@ -9,7 +9,7 @@
 
 **حوّل أي جهاز لوحي أو هاتف أندرويد إلى شاشة ثانية فائقة الأداء لنظام لينكس (Wayland و X11) بتأخير منخفض للغاية، مع ترميز العتاد، والتحكم العكسي باللمس والماوس والقلم.**
 
-[English Documentation](Home)
+[English Documentation](Home) · [🚀 دليل البدء السريع](Getting-Started) · [🔧 حل المشاكل](Troubleshooting-&-FAQ)
 
 </div>
 
@@ -68,4 +68,3 @@ orbiscreen start
 ```bash
 orbiscreen stop
 ```
-

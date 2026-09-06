@@ -114,4 +114,3 @@ In `config.toml`:
 [capture]
 preferred = "auto" # Options: "auto", "kwin-virtual", "wlroots", "evdi", "portal", "x11"
 ```
-

@@ -134,4 +134,3 @@ The Orbiscreen daemon exposes a D-Bus service on the session bus:
 - `GetConfig() -> (s)`: Returns the current active configuration as TOML.
 - `ListClients() -> (as)`: Returns array of connected client IP addresses and descriptors.
 - `Stop() -> ()`: Gracefully stops the daemon.
-

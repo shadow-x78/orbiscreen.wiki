@@ -72,4 +72,3 @@ orbiscreen doctor --fix
    echo "uinput" | sudo tee /etc/modules-load.d/uinput.conf
    ```
 4. Log out and log back in for group membership to take effect.
-
